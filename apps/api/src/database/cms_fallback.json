@@ -1,0 +1,71 @@
+{
+  "home": {
+    "announcement": {
+      "text": "🎉 Free delivery on all celebration cakes ordered this week!"
+    },
+    "hero": {
+      "backgroundImage": "https://res.cloudinary.com/dad0uvu5q/image/upload/v1781798695/midways/cms/bhmqi5uv6tqwelnkdwtg.png",
+      "estText": "Est. 1924 • Hyderabad",
+      "titleLine1": "Delight in",
+      "titleLine2": "Every Drip",
+      "subtitle": "Experience the artisanal craft of Midways. A century of baking heritage captured in every luscious layer and velvet ganache.",
+      "button1Label": "Order Now",
+      "button1Link": "/menu",
+      "button2Label": "Customize Cake",
+      "button2Link": "/customize"
+    },
+    "categoriesSection": {
+      "tag": "Curation",
+      "title": "Browse Our Kitchen"
+    },
+    "categories": [
+      {
+        "id": "celebration-cakes",
+        "name": "Cakes",
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAj2TSecuQnvQzeg-3BeMV82F_gLlKljydI4FflROwnDaqxI1pssyT_JCxf9HTMNOso0pJtxg0rn2NFOOIdIvbPdqtJSjzksQnm-AXSyjNS0nUuGt93i_O9mBUujA2a2IMvDCtiYbxy1HykGJeiSwdtALIHtfNcrIDwY3l0TW1FhsrBCOLWtFgcm3KEe1eEEUfDmnXDklFRgilO1fXi4_5ovLt7xjxiiwa7FNWie6MVjMWjCQphsOb0ocUOGW4TB-hPqmFblsvJ2g"
+      },
+      {
+        "id": "cookies",
+        "name": "Cookies",
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBy0csQxBBTnB1tOmRu_AMjbouZYQU5vm8alzRwSMsBUM-hgoCigLdjJ51tHyYJXJL10Vx9S6_4c86yX-UuGr28LXcqkwZJhqULrg62fTkKw2OtxPjzHKJKqXiq8jbCqMQNQi4-b5TKgr4g3yQmMsbZDWqcRZUKhoSyC4voxDVPOPThR2tTNYdrsgem2qO5nLUesXN-blBb6OAIizFWDM-a35EQgrSIL00e_PBgCUYqnr8zAf5lTyI-o1HB2oz6ieCSzoALGE2Aag"
+      }
+    ],
+    "bestsellersSection": {
+      "tag": "Our Pride",
+      "title": "Signature Delights",
+      "viewAllText": "View All"
+    },
+    "festiveSection": {
+      "backgroundImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuAdRoE8_F8poBagBhj5nDYs2jCK3PB9a2cn7nhpCTrlHazZM5yRU6JclFs6eNuIB-yMCmDwlau8t_UZW0NgqdlygsjPCtRfG-YnPIPBw82p2dA0ygw_k4jLpFwUi6OH6ZpLfFfbU_bqMNskaG9LyRVnf--NEidlGZiL84l5iMyVlnQs0Fw1V9AEibSERZh_kLY9OPLaWYZhn0p_VwvgboROAyIFT4CaBaqXffT_7Ftg8MGa5Glewt-z4RQ_-mOj6em0y2Bo6gUpsQ",
+      "tag": "Festive Special",
+      "title": "The Golden Festive Box",
+      "description": "Celebrate with our exclusive limited-edition hampers. Hand-packed with premium truffles and royal saffron bakes.",
+      "buttonLabel": "Shop Collection",
+      "buttonLink": "/menu?category=gift-hampers"
+    },
+    "loyaltySection": {
+      "tag": "Exclusive Member Club",
+      "title": "Join the Midways Club",
+      "description": "Earn 'Crumbs' on every order and unlock exclusive heritage recipes, early access, and birthday treats.",
+      "buttonLabel": "Sign Up Now",
+      "buttonLink": "/register"
+    },
+    "testimonialSection": {
+      "rating": 5,
+      "quote": "The Walnut Heritage cake is like a time machine. It's exactly how I remember it from my childhood in Abids. Truly the soul of Hyderabad.",
+      "customerImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuCnukNhPX4V6TOz0FYXTmopNgobfNOYRATWBkqvnsMa7CJgQ-csGUKAxjElTo7YnUKgb15wNkeu89Ewp5VGpM89CyOD9nZC5Izf3KCkMkPPDRLwqnyHiWbdIhrKUUNC5O6Z6GAmWizHjX_A4-Lcjm_oO-SzuFi4G1YJnOGRmLKy8t57SwFahVE1jmcqLeXoMrFNnK8dDAtExa41ScQkuR_glCwDXKKRbZ5BcWDiFY8onO_8n7LdneWBazx5q6OY2oRy37lezpFkaQ",
+      "customerName": "Ananya Rao",
+      "customerSubtitle": "Loyal Member since 2012"
+    },
+    "instagramSection": {
+      "title": "Follow the Sweet Life",
+      "subtitle": "Join our community @MidwaysBakery",
+      "images": [
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuCnukNhPX4V6TOz0FYXTmopNgobfNOYRATWBkqvnsMa7CJgQ-csGUKAxjElTo7YnUKgb15wNkeu89Ewp5VGpM89CyOD9nZC5Izf3KCkMkPPDRLwqnyHiWbdIhrKUUNC5O6Z6GAmWizHjX_A4-Lcjm_oO-SzuFi4G1YJnOGRmLKy8t57SwFahVE1jmcqLeXoMrFNnK8dDAtExa41ScQkuR_glCwDXKKRbZ5BcWDiFY8onO_8n7LdneWBazx5q6OY2oRy37lezpFkaQ",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuAj2TSecuQnvQzeg-3BeMV82F_gLlKljydI4FflROwnDaqxI1pssyT_JCxf9HTMNOso0pJtxg0rn2NFOOIdIvbPdqtJSjzksQnm-AXSyjNS0nUuGt93i_O9mBUujA2a2IMvDCtiYbxy1HykGJeiSwdtALIHtfNcrIDwY3l0TW1FhsrBCOLWtFgcm3KEe1eEEUfDmnXDklFRgilO1fXi4_5ovLt7xjxiiwa7FNWie6MVjMWjCQphsOb0ocUOGW4TB-hPqmFblsvJ2g",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuBy0csQxBBTnB1tOmRu_AMjbouZYQU5vm8alzRwSMsBUM-hgoCigLdjJ51tHyYJXJL10Vx9S6_4c86yX-UuGr28LXcqkwZJhqULrg62fTkKw2OtxPjzHKJKqXiq8jbCqMQNQi4-b5TKgr4g3yQmMsbZDWqcRZUKhoSyC4voxDVPOPThR2tTNYdrsgem2qO5nLUesXN-blBb6OAIizFWDM-a35EQgrSIL00e_PBgCUYqnr8zAf5lTyI-o1HB2oz6ieCSzoALGE2Aag",
+        "https://lh3.googleusercontent.com/aida-public/AB6AXuD9QOsNX3vOQyNUANWHKwh6SnezF87DaJGSPlTTBWivqa5fHA6NOuYXKtgcyMReLa-Ci0Lz0CscPKY8kMCTrc29reU0zqPvzvapSZ6r5FopxqWjcnuy6tn2Kguvawy-tnJ4JcbTmhqGNawz6LpUrl6wStw93LfgC_QtBkEb5yJHEpPaxGh8DavIlkOWKnwWY9dd034CQLR2-zz-QFGIUVTyEE60Fz6AtDKbXbouA-mGC76FGVQJGwrlSlACHNpZIDdwFa8G4F6J4A"
+      ]
+    }
+  }
+}
